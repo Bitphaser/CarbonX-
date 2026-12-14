@@ -1,0 +1,19 @@
+app = "carbonx-platform"
+primary_region = "iad"
+
+[build]
+
+[env]
+  PORT = "8787"
+
+[[services]]
+  internal_port = 8787
+  protocol = "tcp"
+
+  [[services.ports]]
+    port = 80
+    handlers = ["http"]
+
+  [[services.ports]]
+    port = 443
+    handlers = ["tls", "http"]

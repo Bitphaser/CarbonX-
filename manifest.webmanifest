@@ -1,0 +1,17 @@
+{
+  "name": "CarbonX Platform",
+  "short_name": "CarbonX",
+  "description": "Realtime carbon credit trading, verification, and portfolio operations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b0a",
+  "theme_color": "#0d120f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

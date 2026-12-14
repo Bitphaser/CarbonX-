@@ -1,0 +1,568 @@
+{
+  "users": [
+    {
+      "id": "user-demo",
+      "name": "Ava Morgan",
+      "email": "demo@carbonx.app",
+      "company": "Northstar Foods",
+      "role": "Sustainability Lead",
+      "location": "San Francisco, CA",
+      "avatar": "AM",
+      "passwordHash": "$2b$10$JOVwXGaCPtkVpcqfTCfV0Om2ApWMAb5NGcJ8Cao0tmCzKWciMbh5y",
+      "createdAt": "2026-04-11T12:05:24.033Z",
+      "holdings": [
+        {
+          "id": "h-1",
+          "creditId": "crb-001",
+          "units": 4200,
+          "avgPrice": 16.2,
+          "retired": 1400,
+          "allocation": 32
+        },
+        {
+          "id": "h-2",
+          "creditId": "crb-003",
+          "units": 1800,
+          "avgPrice": 21.1,
+          "retired": 600,
+          "allocation": 21
+        },
+        {
+          "id": "h-3",
+          "creditId": "crb-006",
+          "units": 1250,
+          "avgPrice": 26.4,
+          "retired": 300,
+          "allocation": 18
+        },
+        {
+          "id": "h-4",
+          "creditId": "crb-002",
+          "units": 5200,
+          "avgPrice": 12.2,
+          "retired": 900,
+          "allocation": 29
+        }
+      ],
+      "activityFeed": [
+        {
+          "id": "a1",
+          "title": "Retired 320 credits for Scope 3 shipment offsets",
+          "time": "2 hours ago",
+          "type": "retirement"
+        },
+        {
+          "id": "a2",
+          "title": "Added 1,200 Nordic Biochar credits to watchlist",
+          "time": "Yesterday",
+          "type": "watchlist"
+        },
+        {
+          "id": "a3",
+          "title": "Generated investor-ready ESG report",
+          "time": "Yesterday",
+          "type": "report"
+        },
+        {
+          "id": "a4",
+          "title": "Connected warehouse telemetry stream",
+          "time": "3 days ago",
+          "type": "integration"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "n1",
+          "text": "Amazon Rainforest Conservation batch verified on-chain.",
+          "time": "8 min ago",
+          "read": false
+        },
+        {
+          "id": "n2",
+          "text": "Trade settlement completed for 240 CRBX credits.",
+          "time": "42 min ago",
+          "read": false
+        },
+        {
+          "id": "n3",
+          "text": "Your quarterly ESG export is ready to download.",
+          "time": "Today",
+          "read": true
+        }
+      ],
+      "supportTickets": [
+        {
+          "id": "CX-1042",
+          "subject": "Registry export for quarterly board deck",
+          "status": "In review",
+          "priority": "High",
+          "updated": "20 min ago"
+        },
+        {
+          "id": "CX-1038",
+          "subject": "Webhook onboarding for retirements API",
+          "status": "Waiting on customer",
+          "priority": "Medium",
+          "updated": "Yesterday"
+        },
+        {
+          "id": "CX-1024",
+          "subject": "Project listing compliance checklist",
+          "status": "Resolved",
+          "priority": "Medium",
+          "updated": "2 days ago"
+        }
+      ],
+      "settings": {
+        "notificationCadence": "Instant for trades, daily for reports",
+        "complianceRegion": "North America + EU",
+        "exportFormat": "CSV, PDF, API webhook",
+        "retirementWorkflow": "Two-step approval enabled"
+      }
+    },
+    {
+      "id": "GkXuNhgBXYCwEAm18Y7dN",
+      "name": "abc",
+      "email": "chirayu9737@gmail.com",
+      "company": "def",
+      "role": "Workspace Admin",
+      "location": "Remote",
+      "avatar": "A",
+      "passwordHash": "$2b$10$vQQ482abN8jgpYn5WcbKaOictvc.y/rGBgjjPapbiW1F6NM2hZzLO",
+      "createdAt": "2026-04-11T12:23:43.196Z",
+      "holdings": [
+        {
+          "id": "udSjBZ1UV0XSP4R1y4VBc",
+          "creditId": "crb-001",
+          "units": 250,
+          "avgPrice": 18.78,
+          "retired": 0,
+          "allocation": 8
+        }
+      ],
+      "activityFeed": [
+        {
+          "id": "8sYTJiesHq-6IZd8_06Te",
+          "title": "Bought 250 credits in Amazon Rainforest Conservation",
+          "time": "Just now",
+          "type": "trade"
+        },
+        {
+          "id": "q_a2D45cDfrUgPAIz5BdB",
+          "title": "Workspace created successfully",
+          "time": "Just now",
+          "type": "system"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "ozqeM4M405Vlf8QJfKM5h",
+          "text": "Purchase confirmed for 250 Amazon Rainforest Conservation credits.",
+          "time": "Just now",
+          "read": false
+        },
+        {
+          "id": "M76VwEk_GhSMt2V0Qgbrd",
+          "text": "Welcome to CarbonX. Your workspace is ready.",
+          "time": "Just now",
+          "read": false
+        }
+      ],
+      "supportTickets": [],
+      "settings": {
+        "notificationCadence": "Instant for trades, daily for reports",
+        "complianceRegion": "Global",
+        "exportFormat": "CSV, PDF",
+        "retirementWorkflow": "Single-step approval"
+      }
+    },
+    {
+      "id": "CXFLv1JBOmSLBI8kh1kuF",
+      "name": "CHIRAYU SASTRY",
+      "email": "sastry.chirayu@gmail.com",
+      "company": "ABC FOODS",
+      "role": "Workspace Admin",
+      "location": "Remote",
+      "avatar": "CS",
+      "passwordHash": "$2b$10$NrYc1nsI9zkYrtBO5KFIh.6Tz.cZ22z9wBPM/F4RotZLct8VVrmUG",
+      "createdAt": "2026-04-11T12:40:30.447Z",
+      "holdings": [],
+      "activityFeed": [
+        {
+          "id": "DWpNoON9dHUBXHT_ZqOf6",
+          "title": "Workspace created successfully",
+          "time": "Just now",
+          "type": "system"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "Y_XRrvsqIPxzTp0T_Kgcc",
+          "text": "Welcome to CarbonX. Your workspace is ready.",
+          "time": "Just now",
+          "read": false
+        }
+      ],
+      "supportTickets": [],
+      "settings": {
+        "notificationCadence": "Instant for trades, daily for reports",
+        "complianceRegion": "Global",
+        "exportFormat": "CSV, PDF",
+        "retirementWorkflow": "Single-step approval"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "id": "crb-001",
+      "project": "Amazon Rainforest Conservation",
+      "projectId": "proj-001",
+      "type": "Forestry",
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "price": 24.37,
+      "change": 8.3,
+      "available": 12150,
+      "verified": true,
+      "iotStatus": "Live",
+      "vintage": 2025,
+      "standard": "Gold Standard",
+      "description": "Protecting 250,000 hectares of Amazon rainforest through community-led conservation and sensor-backed monitoring.",
+      "tags": [
+        "REDD+",
+        "Biodiversity",
+        "Community"
+      ],
+      "co2Total": 124000,
+      "qualityScore": 96
+    },
+    {
+      "id": "crb-002",
+      "project": "Saharan Solar Farm",
+      "projectId": "proj-002",
+      "type": "Renewable Energy",
+      "country": "Morocco",
+      "flag": "🇲🇦",
+      "price": 19.71,
+      "change": 5.8,
+      "available": 34200,
+      "verified": true,
+      "iotStatus": "Live",
+      "vintage": 2025,
+      "standard": "VCS",
+      "description": "Utility-scale solar generation displacing high-carbon grid imports with continuous production telemetry.",
+      "tags": [
+        "Solar",
+        "Grid",
+        "SDG7"
+      ],
+      "co2Total": 342000,
+      "qualityScore": 91
+    },
+    {
+      "id": "crb-003",
+      "project": "Borneo Mangrove Restoration",
+      "projectId": "proj-003",
+      "type": "Blue Carbon",
+      "country": "Indonesia",
+      "flag": "🇮🇩",
+      "price": 33.04,
+      "change": 14.2,
+      "available": 6800,
+      "verified": true,
+      "iotStatus": "Live",
+      "vintage": 2025,
+      "standard": "Gold Standard",
+      "description": "Restoring critical mangrove ecosystems with satellite imaging, salinity sensors, and biomass tracking.",
+      "tags": [
+        "Blue Carbon",
+        "Coastal",
+        "Resilience"
+      ],
+      "co2Total": 68000,
+      "qualityScore": 98
+    },
+    {
+      "id": "crb-004",
+      "project": "Scottish Offshore Wind",
+      "projectId": "proj-004",
+      "type": "Renewable Energy",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "price": 14.8,
+      "change": 5.5,
+      "available": 89100,
+      "verified": true,
+      "iotStatus": "Synced",
+      "vintage": 2024,
+      "standard": "VCS",
+      "description": "Large offshore wind credits with substation reporting and automated issuance rules.",
+      "tags": [
+        "Wind",
+        "Infrastructure",
+        "Energy"
+      ],
+      "co2Total": 891000,
+      "qualityScore": 88
+    },
+    {
+      "id": "crb-005",
+      "project": "Kenyan Cookstoves Programme",
+      "projectId": "proj-005",
+      "type": "Household",
+      "country": "Kenya",
+      "flag": "🇰🇪",
+      "price": 18.35,
+      "change": 11.8,
+      "available": 156000,
+      "verified": true,
+      "iotStatus": "Periodic",
+      "vintage": 2025,
+      "standard": "Gold Standard",
+      "description": "Cleaner household cooking with impact verification from field audits and mobile usage reporting.",
+      "tags": [
+        "Health",
+        "Households",
+        "Inclusion"
+      ],
+      "co2Total": 156000,
+      "qualityScore": 84
+    },
+    {
+      "id": "crb-006",
+      "project": "Nordic Biochar Network",
+      "projectId": "proj-006",
+      "type": "Carbon Removal",
+      "country": "Finland",
+      "flag": "🇫🇮",
+      "price": 30.59,
+      "change": 6,
+      "available": 4400,
+      "verified": true,
+      "iotStatus": "Live",
+      "vintage": 2025,
+      "standard": "Puro.earth",
+      "description": "Premium removal credits from traceable biomass-to-biochar facilities with kiln-level measurement.",
+      "tags": [
+        "Removal",
+        "Biochar",
+        "Premium"
+      ],
+      "co2Total": 44000,
+      "qualityScore": 99
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-001",
+      "name": "Amazon Rainforest Conservation",
+      "location": "Para, Brazil",
+      "stage": "Active issuance",
+      "registry": "Gold Standard",
+      "sensors": 184,
+      "verification": "Live",
+      "summary": "Community-owned forest protection with biometric tree sampling and satellite imagery.",
+      "impact": "124,000 tCO2e verified",
+      "lead": "GreenCanopy Cooperative"
+    },
+    {
+      "id": "proj-002",
+      "name": "Saharan Solar Farm",
+      "location": "Ouarzazate, Morocco",
+      "stage": "Grid connected",
+      "registry": "VCS",
+      "sensors": 68,
+      "verification": "Live",
+      "summary": "Solar generation verified with meter telemetry and settlement proofs.",
+      "impact": "342,000 tCO2e issued",
+      "lead": "SunAtlas Energy"
+    },
+    {
+      "id": "proj-003",
+      "name": "Borneo Mangrove Restoration",
+      "location": "Kalimantan, Indonesia",
+      "stage": "Expansion",
+      "registry": "Gold Standard",
+      "sensors": 94,
+      "verification": "Live",
+      "summary": "Blue carbon restoration blending shoreline resilience and verified removals.",
+      "impact": "68,000 tCO2e issued",
+      "lead": "BlueTide Alliance"
+    },
+    {
+      "id": "proj-004",
+      "name": "Scottish Offshore Wind",
+      "location": "Aberdeen, United Kingdom",
+      "stage": "Operational",
+      "registry": "VCS",
+      "sensors": 72,
+      "verification": "Synced",
+      "summary": "Offshore wind credits backed by continuous infrastructure telemetry.",
+      "impact": "891,000 tCO2e issued",
+      "lead": "North Sea Renewables"
+    },
+    {
+      "id": "proj-005",
+      "name": "Kenyan Cookstoves Programme",
+      "location": "Kisumu, Kenya",
+      "stage": "Monitoring",
+      "registry": "Gold Standard",
+      "sensors": 0,
+      "verification": "Hybrid",
+      "summary": "Household efficiency credits supported by mobile verification and partner audits.",
+      "impact": "156,000 credits available",
+      "lead": "EcoFlame Africa"
+    },
+    {
+      "id": "proj-006",
+      "name": "Nordic Biochar Network",
+      "location": "Oulu, Finland",
+      "stage": "Premium removal",
+      "registry": "Puro.earth",
+      "sensors": 36,
+      "verification": "Live",
+      "summary": "Distributed removal facilities with furnace telemetry and custody-chain logs.",
+      "impact": "44,000 tCO2e removed",
+      "lead": "Arctic Soil Labs"
+    }
+  ],
+  "marketHistory": [
+    {
+      "month": "Jan",
+      "price": 14.2,
+      "volume": 1800,
+      "retirements": 410
+    },
+    {
+      "month": "Feb",
+      "price": 15.1,
+      "volume": 2200,
+      "retirements": 520
+    },
+    {
+      "month": "Mar",
+      "price": 15.8,
+      "volume": 2500,
+      "retirements": 610
+    },
+    {
+      "month": "Apr",
+      "price": 16.3,
+      "volume": 2700,
+      "retirements": 720
+    },
+    {
+      "month": "May",
+      "price": 16.9,
+      "volume": 3200,
+      "retirements": 810
+    },
+    {
+      "month": "Jun",
+      "price": 17.4,
+      "volume": 3600,
+      "retirements": 920
+    },
+    {
+      "month": "Jul",
+      "price": 18.1,
+      "volume": 4100,
+      "retirements": 1030
+    },
+    {
+      "month": "Aug",
+      "price": 18.7,
+      "volume": 4400,
+      "retirements": 1110
+    },
+    {
+      "month": "Sep",
+      "price": 19.3,
+      "volume": 4900,
+      "retirements": 1240
+    },
+    {
+      "month": "Oct",
+      "price": 19.8,
+      "volume": 5300,
+      "retirements": 1380
+    },
+    {
+      "month": "Nov",
+      "price": 20.2,
+      "volume": 5700,
+      "retirements": 1490
+    },
+    {
+      "month": "Dec",
+      "price": 20.9,
+      "volume": 6200,
+      "retirements": 1620
+    }
+  ],
+  "monthlyPerformance": [
+    {
+      "period": "Q1",
+      "value": 184000,
+      "benchmark": 171000
+    },
+    {
+      "period": "Q2",
+      "value": 212000,
+      "benchmark": 183000
+    },
+    {
+      "period": "Q3",
+      "value": 248000,
+      "benchmark": 199000
+    },
+    {
+      "period": "Q4",
+      "value": 284600,
+      "benchmark": 221000
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "b1",
+      "title": "How on-chain retirement changes ESG reporting",
+      "category": "Insights",
+      "readTime": "6 min read"
+    },
+    {
+      "id": "b2",
+      "title": "What makes a high-quality carbon project in 2026",
+      "category": "Marketplace",
+      "readTime": "8 min read"
+    },
+    {
+      "id": "b3",
+      "title": "Why IoT-backed verification lowers trust friction",
+      "category": "Verification",
+      "readTime": "5 min read"
+    }
+  ],
+  "careerOpenings": [
+    {
+      "id": "c1",
+      "title": "Product Designer",
+      "team": "Design",
+      "location": "Remote",
+      "type": "Full-time"
+    },
+    {
+      "id": "c2",
+      "title": "Climate Data Engineer",
+      "team": "Engineering",
+      "location": "London",
+      "type": "Full-time"
+    },
+    {
+      "id": "c3",
+      "title": "Customer Success Manager",
+      "team": "Operations",
+      "location": "New York",
+      "type": "Hybrid"
+    }
+  ]
+}

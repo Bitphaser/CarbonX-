@@ -1,0 +1,165 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum WorkspaceRole {
+  OWNER
+  ADMIN
+  TRADER
+  ANALYST
+  SUPPORT
+  VIEWER
+}
+
+enum TicketStatus {
+  OPEN
+  IN_REVIEW
+  WAITING_ON_CUSTOMER
+  RESOLVED
+}
+
+enum AuditAction {
+  LOGIN
+  REGISTER
+  CREATE_TICKET
+  UPDATE_SETTINGS
+  EXECUTE_TRADE
+  INVITE_MEMBER
+  VERIFY_EMAIL
+  REQUEST_PASSWORD_RESET
+  RESET_PASSWORD
+}
+
+enum TradeSide {
+  BUY
+  SELL
+}
+
+model Organization {
+  id            String            @id @default(cuid())
+  name          String
+  slug          String            @unique
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  memberships   Membership[]
+  supportTickets SupportTicket[]
+  auditLogs     AuditLog[]
+}
+
+model User {
+  id                   String           @id @default(cuid())
+  name                 String
+  email                String           @unique
+  passwordHash         String
+  avatar               String?
+  title                String?
+  emailVerified        Boolean          @default(false)
+  emailVerificationToken String?
+  refreshTokenHash     String?
+  resetTokenHash       String?
+  resetTokenExpiresAt  DateTime?
+  createdAt            DateTime         @default(now())
+  updatedAt            DateTime         @updatedAt
+  memberships          Membership[]
+  trades               Trade[]
+  supportTickets       SupportTicket[]
+  auditLogs            AuditLog[]
+}
+
+model Membership {
+  id             String         @id @default(cuid())
+  role           WorkspaceRole
+  organizationId String
+  userId         String
+  createdAt      DateTime       @default(now())
+  organization   Organization   @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user           User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([organizationId, userId])
+}
+
+model CarbonProject {
+  id            String          @id @default(cuid())
+  externalId    String?         @unique
+  name          String
+  country       String
+  location      String
+  stage         String
+  registry      String
+  sensors       Int             @default(0)
+  verification  String
+  summary       String
+  impact        String
+  lead          String
+  credits       CarbonCredit[]
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+}
+
+model CarbonCredit {
+  id            String          @id @default(cuid())
+  symbol        String          @unique
+  projectId     String
+  type          String
+  country       String
+  flag          String
+  price         Float
+  change        Float
+  available     Int
+  verified      Boolean         @default(true)
+  iotStatus     String
+  vintage       Int
+  standard      String
+  description   String
+  tags          String[]
+  co2Total      Int
+  qualityScore  Int
+  updatedAt     DateTime        @updatedAt
+  project       CarbonProject   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  trades        Trade[]
+}
+
+model Trade {
+  id             String        @id @default(cuid())
+  side           TradeSide
+  quantity       Int
+  unitPrice      Float
+  totalValue     Float
+  creditId       String
+  userId         String
+  organizationId String
+  createdAt      DateTime      @default(now())
+  credit         CarbonCredit  @relation(fields: [creditId], references: [id])
+  user           User          @relation(fields: [userId], references: [id])
+}
+
+model SupportTicket {
+  id             String        @id @default(cuid())
+  subject        String
+  description    String
+  priority       String
+  status         TicketStatus  @default(OPEN)
+  organizationId String
+  userId         String
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  organization   Organization  @relation(fields: [organizationId], references: [id])
+  user           User          @relation(fields: [userId], references: [id])
+}
+
+model AuditLog {
+  id             String        @id @default(cuid())
+  action         AuditAction
+  message        String
+  metadata       Json?
+  organizationId String?
+  userId         String?
+  createdAt      DateTime      @default(now())
+  organization   Organization? @relation(fields: [organizationId], references: [id])
+  user           User?         @relation(fields: [userId], references: [id])
+}
